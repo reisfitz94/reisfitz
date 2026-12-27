@@ -5,23 +5,23 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-green.svg)](#python-programs)
 [![R 3.0+](https://img.shields.io/badge/R-3.0+-blue.svg)](#r-programs)
 
-Portfolio of optimization programs for healthcare companies and biotech organizations. Four complementary systems reduce operational inefficiencies, improve decision-making speed, and enhance data accuracy across clinical research, experimental design, and laboratory operations.
+Learning/portfolio collection of exploratory bioinformatics and biotech data-analysis prototypes. Examples use synthetic or illustrative data unless otherwise stated, have not been validated in real-world clinical or therapeutic studies, and are not intended for clinical, diagnostic, or treatment decisions. Any candidate genes or pathways mentioned are hypotheses for further review, not validated therapeutic targets.
 
 ## 📋 Programs
 
 ### 1. **Clinical Protocol Optimizer (CPO)** — R
-Optimize clinical study data collection protocols by integrating biology expertise with data interpretation.
+Exploratory prototype for reviewing clinical study data collection protocols using biology and data-interpretation concepts; educational only and not validated for clinical use.
 
 **Features:**
 - Protocol efficiency analysis (time burden, redundancy, clinical value assessment)
 - Critical variable identification (biological + statistical ranking)
 - Priority-ranked optimization recommendations
 - 3-phase implementation roadmap (Quick Wins → Core → Long-term)
-- Clinical safety impact assessment (zero critical variable loss)
+- Illustrative safety-impact checklist (not a clinical safety assessment; no guarantee against loss of important variables)
 
 **Files:**
 - `clinical_protocol_optimizer.R` — Core implementation (700 lines)
-- `clinical_protocol_examples.R` — 4 real-world therapeutic studies
+- `clinical_protocol_examples.R` — 4 illustrative synthetic therapeutic-area example scenarios (not real-world studies)
 - `clinical_protocol_test_suite.R` — 24 validation tests
 - `clinical_protocol_demo.py` — Results demonstration
 - `CLINICAL_PROTOCOL_QUICK_START.md` — 5-minute guide
@@ -51,19 +51,19 @@ export_protocol_results(results, output_dir = "output/")
 ---
 
 ### 2. **Biotech Research Optimizer (BRO)** — Python
-Reduce experimental trial-and-error through genomic and expression data analysis. Identifies biological patterns, therapeutic targets, and drug responses.
+Exploratory analysis of genomic and expression data that may surface biological patterns and candidate genes/pathways for follow-up; it does not identify validated therapeutic targets or predict drug responses.
 
 **Features:**
 - Genomic hotspot identification
 - Gene co-expression module detection
 - Outlier sample detection
-- Disease risk stratification
-- Drug response prediction
+- Exploratory grouping related to disease-risk hypotheses (not validated risk stratification)
+- Exploratory drug-response hypothesis analysis (not validated prediction)
 - Multi-omics integration
 
 **Files:**
 - `biotech_research_optimizer.py` — Core implementation (500 lines)
-- `biotech_examples.py` — 5 clinical scenarios
+- `biotech_examples.py` — 5 illustrative synthetic clinical-area scenarios
 - `biotech_test_suite.py` — 14 validation tests
 - `BIOTECH_QUICK_START.md` — Quick reference
 - `BIOTECH_OPTIMIZER_GUIDE.md` — Complete documentation
@@ -85,9 +85,9 @@ optimizer.generate_report(insights, "report.json")
 
 **Outputs:**
 
-- Identifies 5-10 therapeutic targets per study
+- May surface candidate genes/pathways for further review (hypotheses only, not validated therapeutic targets)
 - Detects co-expression networks (0.85 correlation threshold)
-- Accelerates drug response prediction
+- Accelerates Exploratory drug-response hypothesis analysis (not validated prediction)
 
 ---
 
@@ -163,7 +163,7 @@ export_results(results, output_dir = "accuracy_analysis/")
 **Outputs:**
 
 - Identifies quality issues across studies
-- Supports meta-analysis of 20+ studies
+- Illustrates concepts that could inform meta-analysis workflows (not validated across 20+ studies)
 
 
 ---
@@ -224,8 +224,8 @@ Rscript -e "source('lab_data_accuracy_examples.R'); run_all_examples()"
 
 | Program | Therapeutic Area | Sample Size | Focus | Notes |
 |---------|-----------------|-------------|-----------------|----------------|
-| **CPO** | Cardiovascular | 800 patients | — | — |
-| **CPO** | Diabetes | 600 patients | — | — |
+| **CPO** | Cardiovascular | 800 synthetic/example records | — | — |
+| **CPO** | Diabetes | 600 synthetic/example records | — | — |
 | **CPO** | Oncology | 400 patients | — | — |
 | **CPO** | Rare Disease | 250 patients | — | — |
 | **BRO** | Cancer Research | 100-500 genes | — | Research acceleration |
@@ -246,7 +246,7 @@ Complete guides (20-30 minutes each):
 - [`BIOTECH_OPTIMIZER_GUIDE.md`](BIOTECH_OPTIMIZER_GUIDE.md) — BRO full documentation
 - [`BIOTECH_IMPLEMENTATION_SUMMARY.md`](BIOTECH_IMPLEMENTATION_SUMMARY.md) — BRO project summary
 
-Real-world examples included in each program:
+Illustrative synthetic examples included in each program:
 - CPO: Cardiovascular, Diabetes, Cancer, Rare Disease studies
 - BRO: Cancer expression, drug response, pathway, multi-omics, risk stratification
 - LWO: Clinical diagnostics, research, genomics, biobank workflows
@@ -287,8 +287,8 @@ python3 lab_workflow_test_suite.py
 
 ### Biotech Companies
 
-- Identify therapeutic targets faster
-- Predict drug response earlier in development
+- Explore candidate genes/pathways for follow-up review
+- Explore drug-response hypotheses earlier in analysis (not validated prediction) in development
 - Scale research productivity
 
 ### Academic & Research Institutions
@@ -337,7 +337,7 @@ Issues, feature suggestions, and pull requests welcome. Please ensure:
 
 See the detailed documentation files for:
 - Installation & setup troubleshooting
-- Real-world implementation examples
+- Illustrative implementation examples using synthetic/example data
 - Performance optimization tips
 - Architecture & design decisions
 
