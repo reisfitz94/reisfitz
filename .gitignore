@@ -231,3 +231,18 @@ __pycache__/
 .Rproj.user/
 .DS_Store
 secrets.yml
+
+# Local editors, databases, and generated state
+.vscode/
+.idea/
+*.db
+*.sqlite
+*.sqlite3
+trading_signals.db
+
+
+
+
+
+
+
