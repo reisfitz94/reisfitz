@@ -346,3 +346,41 @@ Start with the quick-start guides for your program of interest!
 ---
 
 **Made with ❤️ for healthcare and biotech organizations**
+
+## How to run
+
+Prerequisites: Python 3.10+ (3.11/3.12 recommended) and, for the `.R` scripts, R 4.x. Some scripts call network data sources (for example Yahoo Finance via `yfinance`) and will not produce live data offline; AWS-related code needs your own AWS credentials and is optional.
+
+```bash
+git clone https://github.com/reisfitz94/reisfitz.git
+cd reisfitz
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt -r biotech_requirements.txt
+```
+
+Entry points (run from the repository root; pass `--help` first where supported, and review a script before running it):
+
+```bash
+python biotech_examples.py
+python lab_workflow_examples.py
+python clinical_protocol_demo.py
+python gc_content_calculator.py --help
+python genetic_sequence_analyzer.py --help
+python check_processor.py --help
+python financial_ml.py
+python monte_carlo_option_pricing.py
+python risk_analysis_tool.py
+python stock_analysis.py
+python -m trading_engine   # needs trading_engine/.env with your own keys; see trading_engine/.env.example
+```
+
+R examples (from the repository root):
+
+```bash
+Rscript clinical_protocol_examples.R
+Rscript lab_data_accuracy_examples.R
+```
+
+Notes: generated reports, databases (`*.db`), caches, and `.venv/` are git-ignored and should not be committed. If an R script reports a missing package, install it in R with `install.packages("<package>")` and re-run.
