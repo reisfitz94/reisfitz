@@ -131,7 +131,7 @@ print(analysis)
 ---
 
 ### 4. **Lab Data Accuracy Optimizer (LDAO)** — R
-Enhance data accuracy across **20+ research studies** through biological assay analytics. Validates quality, identifies inconsistencies, and provides actionable recommendations.
+Explore data-quality checks across example datasets through biological assay analytics. Validates quality, identifies inconsistencies, and provides actionable recommendations.
 
 **Features:**
 - Comprehensive QC validation (missing values, outliers, ranges)
@@ -163,7 +163,7 @@ export_results(results, output_dir = "accuracy_analysis/")
 **Outputs:**
 
 - Identifies quality issues across studies
-- Illustrates concepts that could inform meta-analysis workflows (not validated across 20+ studies)
+- Illustrates concepts that could inform meta-analysis workflows (not validated across example datasets)
 
 
 ---
@@ -226,11 +226,11 @@ Rscript -e "source('lab_data_accuracy_examples.R'); run_all_examples()"
 |---------|-----------------|-------------|-----------------|----------------|
 | **CPO** | Cardiovascular | 800 synthetic/example records | — | — |
 | **CPO** | Diabetes | 600 synthetic/example records | — | — |
-| **CPO** | Oncology | 400 patients | — | — |
-| **CPO** | Rare Disease | 250 patients | — | — |
+| **CPO** | Oncology | 400 synthetic/example records | — | — |
+| **CPO** | Rare Disease | 250 synthetic/example records | — | — |
 | **BRO** | Cancer Research | 100-500 genes | — | Research acceleration |
 | **LWO** | Clinical Diagnostics | 200-2000 samples | — | — |
-| **LDAO** | Multi-study validation | 20+ studies | — | Quality assurance |
+| **LDAO** | Multi-dataset example checks (not validation across real studies) | example datasets | — | Quality assurance |
 
 ---
 
